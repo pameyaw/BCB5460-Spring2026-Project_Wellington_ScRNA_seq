@@ -1,0 +1,39 @@
+# BCB5460 Project Data Sources - Wellington et al. 2024
+
+
+
+Due to GitHub's file size limitations, the large RDS objects (Processed Monocle 3 and Seurat objects) are not hosted in this repository. Please download them from the following authoritative sources:
+
+
+
+1. AUTHOR'S GOOGLE DRIVE (Recommended for Replication)
+
+All pre-processed RDS files used in the Wellington et al. scripts (sci-RNA-seq, 10X iPS, and Integration objects) are hosted here:
+
+Link: https://drive.google.com/drive/folders/1ZC-xSr_gbxWiAzEikTDUW1jlt3_aVlSJ
+
+
+
+2. NCBI GENE EXPRESSION OMNIBUS (GEO)
+
+For raw FASTQ and processed count matrices:
+
+- sci-RNA-seq Atlas: GSE274082
+
+- 10X iPSC Day 8: GSE274084
+
+Link: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE274082
+
+
+
+3. CZ CELLxGENE PORTAL
+
+For interactive visualization of the final integrated objects:
+
+Link: https://cellxgene.cziscience.com/collections/4a2c25af-558a-45fc-bc9a-54ec44a1d63f
+
+
+
+INSTRUCTIONS:
+
+To run the scripts in the /codes directory, download the RDS files from the Google Drive link above and place them in your local directory (default path expected by scripts is "~/RDS_objects/").
